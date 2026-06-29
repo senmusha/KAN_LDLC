@@ -1,0 +1,14 @@
+__pycache__/
+.vscode/
+
+*.npz
+*.h5
+*.pth
+*.pt
+*.pkl
+*.mat
+
+compare_results/
+compare_results_seed3/
+train_shards_*/
+train_single_file/
